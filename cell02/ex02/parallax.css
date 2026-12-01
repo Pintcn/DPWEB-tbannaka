@@ -1,0 +1,42 @@
+html, body {
+	margin: 0;
+	padding: 0;
+	font-family: Arial, Helvetica, sans-serif;
+}
+
+section {
+	height: 100vh;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.parallax {
+	background-attachment: fixed;
+	background-position: center;
+	background-repeat: no-repeat;
+	background-size: cover;
+}
+
+.image1 {
+	background-color: #888;
+	background-image: url("https://upload.wikimedia.org/wikipedia/en/9/96/Meme_Man_on_transparent_background.webp");
+}
+
+.image2 {
+	background-color: #888;
+	background-image: url("https://marketeeronline.co/archives/369829/picture-meme-doge");
+}
+
+.block {
+	background-color: black;
+	color: white;
+}
+
+.message {
+	color: white;
+	font-size: 2em;
+	text-align: center;
+	text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.8);
+	margin: 0;
+}
