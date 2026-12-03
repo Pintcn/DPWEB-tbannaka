@@ -1,6 +1,3 @@
-// =========================================================================
-// 🛠️ ข้อมูลมาสคอตทั้ง 20 ตัว (เปลี่ยนรูปภาพที่ช่อง image ได้เลย)
-// =========================================================================
 const questions = [
     { image: "https://placehold.co/400x400/74b9ff/ffffff?text=1.+POLCASAN", cropOrigin: "30% 25%", zoom: 2.8, options: ["POLCASAN (โพก้าซัง)", "BABII (เบบี๋)", "PERMPOON (เพิ่มพูน)", "JAIDEE (ใจดี)"], answer: 0, parent: "เต - นิว" },
     { image: "https://placehold.co/400x400/ff7675/ffffff?text=2.+PERMPOON", cropOrigin: "70% 30%", zoom: 2.8, options: ["TOMAFOX (โทมะฟอกซ์)", "PERMPOON (เพิ่มพูน)", "AVOCEAN (อะโวเชี่ยน)", "JUMMO (จัมโม่)"], answer: 1, parent: "ปอนด์ - ภูวินทร์" },
