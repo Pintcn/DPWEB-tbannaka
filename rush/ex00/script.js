@@ -1,26 +1,26 @@
 const questions = [
-    { image: "https://placehold.co/400x400/74b9ff/ffffff?text=1.+POLCASAN", cropOrigin: "30% 25%", zoom: 2.8, options: ["POLCASAN (โพก้าซัง)", "BABII (เบบี๋)", "PERMPOON (เพิ่มพูน)", "JAIDEE (ใจดี)"], answer: 0, parent: "เต - นิว" },
-    { image: "https://placehold.co/400x400/ff7675/ffffff?text=2.+PERMPOON", cropOrigin: "70% 30%", zoom: 2.8, options: ["TOMAFOX (โทมะฟอกซ์)", "PERMPOON (เพิ่มพูน)", "AVOCEAN (อะโวเชี่ยน)", "JUMMO (จัมโม่)"], answer: 1, parent: "ปอนด์ - ภูวินทร์" },
-    { image: "https://placehold.co/400x400/55efc4/2d3436?text=3.+BABII", cropOrigin: "50% 75%", zoom: 2.6, options: ["KING MAN (คิงแมน)", "SAMRUAY (สำรวย)", "BABII (เบบี๋)", "DOMIIA (โดเมียร์)"], answer: 2, parent: "ออฟ - กัน" },
-    { image: "https://placehold.co/400x400/ffeaa7/2d3436?text=4.+TOMAFOX", cropOrigin: "25% 65%", zoom: 3.0, options: ["JAIDEE (ใจดี)", "YUZU MUMU (ยูซุ มูมู)", "WESLEY (เวสลีย์)", "TOMAFOX (โทมะฟอกซ์)"], answer: 3, parent: "ฟอส - บุ๊ค" },
-    { image: "https://placehold.co/400x400/a29bfe/ffffff?text=5.+JAIDEE", cropOrigin: "60% 20%", zoom: 2.7, options: ["JAIDEE (ใจดี)", "LOOK KHUNNOO (ลูกคุณหนู)", "CERI (เซรี่)", "MOMO (โมโม่)"], answer: 0, parent: "จุง - ดัง" },
-    { image: "https://placehold.co/400x400/fd79a8/ffffff?text=6.+MUVMUV", cropOrigin: "35% 35%", zoom: 2.8, options: ["LUNAR (ลูน่า)", "MUVMUV (เมิฟเมิฟ)", "ANY (เอนี่)", "PAODY (เปาดี้)"], answer: 1, parent: "มิ้ลค์ - เลิฟ" },
-    { image: "https://placehold.co/400x400/81ecec/2d3436?text=7.+LUNAR", cropOrigin: "65% 70%", zoom: 2.9, options: ["ANY (เอนี่)", "MUVMUV (เมิฟเมิฟ)", "LUNAR (ลูน่า)", "GUINZLY (กวินซ์ลี่)"], answer: 2, parent: "น้ำตาล - ฟิล์ม" },
-    { image: "https://placehold.co/400x400/fab1a0/2d3436?text=8.+ANY", cropOrigin: "50% 25%", zoom: 2.7, options: ["LUNAR (ลูน่า)", "CERI (เซรี่)", "NONG NOOONG (น้องนุ่ง)", "ANY (เอนี่)"], answer: 3, parent: "เอมี่ - บอนนี่" },
-    { image: "https://placehold.co/400x400/00b894/ffffff?text=9.+AVOCEAN", cropOrigin: "20% 50%", zoom: 2.8, options: ["AVOCEAN (อะโวเชี่ยน)", "MR. SATURNWORLD", "METAA (เมต้า)", "LYKYOU (ไลก์ยู)"], answer: 0, parent: "จิมมี่ - ซี" },
-    { image: "https://placehold.co/400x400/fdcb6e/2d3436?text=10.+YUZU+MUMU", cropOrigin: "75% 65%", zoom: 3.0, options: ["POLCASAN (โพก้าซัง)", "YUZU MUMU (ยูซุ มูมู)", "JUMMO (จัมโม่)", "SAMRUAY (สำรวย)"], answer: 1, parent: "เฟิร์ส - ข้าวตัง" },
-    { image: "https://placehold.co/400x400/0984e3/ffffff?text=11.+LOOK+KHUNNOO", cropOrigin: "40% 20%", zoom: 2.7, options: ["KING MAN (คิงแมน)", "NILKNHAKE (นิลค์เนค)", "LOOK KHUNNOO (ลูกคุณหนู)", "WESLEY (เวสลีย์)"], answer: 2, parent: "เจมีไนน์ - โฟร์ท" },
-    { image: "https://placehold.co/400x400/6c5ce7/ffffff?text=12.+DOMIIA", cropOrigin: "60% 75%", zoom: 2.8, options: ["MOMO (โมโม่)", "BABII (เบบี๋)", "PAODY (เปาดี้)", "DOMIIA (โดเมียร์)"], answer: 3, parent: "เพิร์ธ - แซนต้า" },
-    { image: "https://placehold.co/400x400/e17055/ffffff?text=13.+JUMMO", cropOrigin: "30% 70%", zoom: 2.9, options: ["JUMMO (จัมโม่)", "PERMPOON (เพิ่มพูน)", "TOMAFOX (โทมะฟอกซ์)", "GUINZLY (กวินซ์ลี่)"], answer: 0, parent: "จูเนียร์ - มาร์ค" },
-    { image: "https://placehold.co/400x400/00cec9/ffffff?text=14.+WESLEY", cropOrigin: "50% 30%", zoom: 2.7, options: ["LYKYOU (ไลก์ยู)", "WESLEY (เวสลีย์)", "CERI (เซรี่)", "METAA (เมต้า)"], answer: 1, parent: "วิลเลี่ยม - เอส" },
-    { image: "https://placehold.co/400x400/d63031/ffffff?text=15.+KING+MAN", cropOrigin: "70% 25%", zoom: 2.8, options: ["MR. SATURNWORLD", "JAIDEE (ใจดี)", "KING MAN (คิงแมน)", "AVOCEAN (อะโวเชี่ยน)"], answer: 2, parent: "คริส - สิงโต" },
-    { image: "https://placehold.co/400x400/e84393/ffffff?text=16.+MR.SATURNWORLD", cropOrigin: "25% 30%", zoom: 2.6, options: ["NONG NOOONG (น้องนุ่ง)", "SAMRUAY (สำรวย)", "NILKNHAKE (นิลค์เนค)", "MR. SATURNWORLD"], answer: 3, parent: "เอิร์ท - มิกซ์" },
-    { image: "https://placehold.co/400x400/55efc4/2d3436?text=17.+SAMRUAY", cropOrigin: "65% 60%", zoom: 2.8, options: ["SAMRUAY (สำรวย)", "POLCASAN (โพก้าซัง)", "YUZU MUMU (ยูซุ มูมู)", "DOMIIA (โดเมียร์)"], answer: 0, parent: "วินนี่ - สตางค์" },
-    { image: "https://placehold.co/400x400/74b9ff/ffffff?text=18.+NONG+NOOONG", cropOrigin: "45% 75%", zoom: 2.9, options: ["MUVMUV (เมิฟเมิฟ)", "NONG NOOONG (น้องนุ่ง)", "PAODY (เปาดี้)", "MOMO (โมโม่)"], answer: 1, parent: "ซี - คีน" },
-    { image: "https://placehold.co/400x400/a29bfe/ffffff?text=19.+PAODY", cropOrigin: "35% 25%", zoom: 2.7, options: ["BABII (เบบี๋)", "ANY (เอนี่)", "PAODY (เปาดี้)", "LUNAR (ลูน่า)"], answer: 2, parent: "บุ๋น - เปรม" },
-    { image: "https://placehold.co/400x400/ffeaa7/2d3436?text=20.+GUINZLY", cropOrigin: "60% 35%", zoom: 2.8, options: ["WESLEY (เวสลีย์)", "CERI (เซรี่)", "LOOK KHUNNOO (ลูกคุณหนู)", "GUINZLY (กวินซ์ลี่)"], answer: 3, parent: "จอส - กวิน" }
+   const questions = [
+    { image: "images/polcasan.jpg", cropOrigin: "30% 25%", zoom: 2.8, options: ["POLCASAN (โพก้าซัง)", "BABII (เบบี๋)", "PERMPOON (เพิ่มพูน)", "JAIDEE (ใจดี)"], answer: 0, parent: "เต - นิว" },
+    { image: "images/permpoon.jpg", cropOrigin: "70% 30%", zoom: 2.8, options: ["TOMAFOX (โทมะฟอกซ์)", "PERMPOON (เพิ่มพูน)", "AVOCEAN (อะโวเชี่ยน)", "JUMMO (จัมโม่)"], answer: 1, parent: "ปอนด์ - ภูวินทร์" },
+    { image: "images/babii.jpg", cropOrigin: "50% 75%", zoom: 2.6, options: ["KING MAN (คิงแมน)", "SAMRUAY (สำรวย)", "BABII (เบบี๋)", "DOMIIA (โดเมียร์)"], answer: 2, parent: "ออฟ - กัน" },
+    { image: "images/tomafox.jpg", cropOrigin: "25% 65%", zoom: 3.0, options: ["JAIDEE (ใจดี)", "YUZU MUMU (ยูซุ มูมู)", "WESLEY (เวสลีย์)", "TOMAFOX (โทมะฟอกซ์)"], answer: 3, parent: "ฟอส - บุ๊ค" },
+    { image: "images/jaidee.jpg", cropOrigin: "60% 20%", zoom: 2.7, options: ["JAIDEE (ใจดี)", "LOOK KHUNNOO (ลูกคุณหนู)", "CERI (เซรี่)", "MOMO (โมโม่)"], answer: 0, parent: "จุง - ดัง" },
+    { image: "images/muvmuv.jpg", cropOrigin: "35% 35%", zoom: 2.8, options: ["LUNAR (ลูน่า)", "MUVMUV (เมิฟเมิฟ)", "ANY (เอนี่)", "PAODY (เปาดี้)"], answer: 1, parent: "มิ้ลค์ - เลิฟ" },
+    { image: "images/lunar.jpg", cropOrigin: "65% 70%", zoom: 2.9, options: ["ANY (เอนี่)", "MUVMUV (เมิฟเมิฟ)", "LUNAR (ลูน่า)", "GUINZLY (กวินซ์ลี่)"], answer: 2, parent: "น้ำตาล - ฟิล์ม" },
+    { image: "images/any.jpg", cropOrigin: "50% 25%", zoom: 2.7, options: ["LUNAR (ลูน่า)", "CERI (เซรี่)", "NONG NOOONG (น้องนุ่ง)", "ANY (เอนี่)"], answer: 3, parent: "เอมี่ - บอนนี่" },
+    { image: "images/avocean.jpg", cropOrigin: "20% 50%", zoom: 2.8, options: ["AVOCEAN (อะโวเชี่ยน)", "MR. SATURNWORLD", "METAA (เมต้า)", "LYKYOU (ไลก์ยู)"], answer: 0, parent: "จิมมี่ - ซี" },
+    { image: "images/yuzumumu.jpg", cropOrigin: "75% 65%", zoom: 3.0, options: ["POLCASAN (โพก้าซัง)", "YUZU MUMU (ยูซุ มูมู)", "JUMMO (จัมโม่)", "SAMRUAY (สำรวย)"], answer: 1, parent: "เฟิร์ส - ข้าวตัง" },
+    { image: "images/lookkhunnoo.jpg", cropOrigin: "40% 20%", zoom: 2.7, options: ["KING MAN (คิงแมน)", "NILKNHAKE (นิลค์เนค)", "LOOK KHUNNOO (ลูกคุณหนู)", "WESLEY (เวสลีย์)"], answer: 2, parent: "เจมีไนน์ - โฟร์ท" },
+    { image: "images/domiia.jpg", cropOrigin: "60% 75%", zoom: 2.8, options: ["MOMO (โมโม่)", "BABII (เบบี๋)", "PAODY (เปาดี้)", "DOMIIA (โดเมียร์)"], answer: 3, parent: "เพิร์ธ - แซนต้า" },
+    { image: "images/jummo.jpg", cropOrigin: "30% 70%", zoom: 2.9, options: ["JUMMO (จัมโม่)", "PERMPOON (เพิ่มพูน)", "TOMAFOX (โทมะฟอกซ์)", "GUINZLY (กวินซ์ลี่)"], answer: 0, parent: "จูเนียร์ - มาร์ค" },
+    { image: "images/wesley.jpg", cropOrigin: "50% 30%", zoom: 2.7, options: ["LYKYOU (ไลก์ยู)", "WESLEY (เวสลีย์)", "CERI (เซรี่)", "METAA (เมต้า)"], answer: 1, parent: "วิลเลี่ยม - เอส" },
+    { image: "images/kingman.jpg", cropOrigin: "70% 25%", zoom: 2.8, options: ["MR. SATURNWORLD", "JAIDEE (ใจดี)", "KING MAN (คิงแมน)", "AVOCEAN (อะโวเชี่ยน)"], answer: 2, parent: "คริส - สิงโต" },
+    { image: "images/saturnworld.jpg", cropOrigin: "25% 30%", zoom: 2.6, options: ["NONG NOOONG (น้องนุ่ง)", "SAMRUAY (สำรวย)", "NILKNHAKE (นิลค์เนค)", "MR. SATURNWORLD"], answer: 3, parent: "เอิร์ท - มิกซ์" },
+    { image: "images/samruay.jpg", cropOrigin: "65% 60%", zoom: 2.8, options: ["SAMRUAY (สำรวย)", "POLCASAN (โพก้าซัง)", "YUZU MUMU (ยูซุ มูมู)", "DOMIIA (โดเมียร์)"], answer: 0, parent: "วินนี่ - สตางค์" },
+    { image: "images/nongnooong.jpg", cropOrigin: "45% 75%", zoom: 2.9, options: ["MUVMUV (เมิฟเมิฟ)", "NONG NOOONG (น้องนุ่ง)", "PAODY (เปาดี้)", "MOMO (โมโม่)"], answer: 1, parent: "ซี - คีน" },
+    { image: "images/paody.jpg", cropOrigin: "35% 25%", zoom: 2.7, options: ["BABII (เบบี๋)", "ANY (เอนี่)", "PAODY (เปาดี้)", "LUNAR (ลูน่า)"], answer: 2, parent: "บุ๋น - เปรม" },
+    { image: "images/guinzly.jpg", cropOrigin: "60% 35%", zoom: 2.8, options: ["WESLEY (เวสลีย์)", "CERI (เซรี่)", "LOOK KHUNNOO (ลูกคุณหนู)", "GUINZLY (กวินซ์ลี่)"], answer: 3, parent: "จอส - กวิน" }
 ];
-
 let currentQuestionIndex = 0;
 let score = 0;
 
