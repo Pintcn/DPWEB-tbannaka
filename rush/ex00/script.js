@@ -18,7 +18,7 @@ const questions = [
     { image: "images/samruay.jpg", cropOrigin: "65% 60%", zoom: 2.8, options: ["SAMRUAY (สำรวย)", "POLCASAN (โพก้าซัง)", "YUZU MUMU (ยูซุ มูมู)", "DOMIIA (โดเมียร์)"], answer: 0, parent: "วินนี่ - สตางค์" },
     { image: "images/nongnooong.jpg", cropOrigin: "45% 75%", zoom: 2.9, options: ["MUVMUV (เมิฟเมิฟ)", "NONG NOOONG (น้องนุ่ง)", "PAODY (เปาดี้)", "MOMO (โมโม่)"], answer: 1, parent: "ซี - คีน" },
     { image: "images/paody.jpg", cropOrigin: "35% 25%", zoom: 2.7, options: ["BABII (เบบี๋)", "ANY (เอนี่)", "PAODY (เปาดี้)", "LUNAR (ลูน่า)"], answer: 2, parent: "บุ๋น - เปรม" },
-    { image: "images/guinzly.jpg", cropOrigin: "60% 35%", zoom: 2.8, options: ["WESLEY (เวสลีย์)", "CERI (เซรี่)", "LOOK KHUNNOO (ลูกคุณหนู)", "GUINZLY (กวินซ์ลี่)"], answer: 3, parent: "จอส - กวิน" }
+    { image: "images/neona.jpg", cropOrigin: "60% 35%", zoom: 2.8, options: ["WESLEY (เวสลีย์)", "CERI (เซรี่)", "LOOK KHUNNOO (ลูกคุณหนู)", "NEONA (นีโอน่า)"], answer: 3, parent: "นานิ" }
 ];
 
 let currentQuestionIndex = 0;
