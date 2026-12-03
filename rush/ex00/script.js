@@ -8,7 +8,7 @@ const questions = [
     { image: "images/lunar.jpg", cropOrigin: "65% 70%", zoom: 2.9, options: ["ANY (เอนี่)", "MUVMUV (เมิฟเมิฟ)", "LUNAR (ลูน่า)", "GUINZLY (กวินซ์ลี่)"], answer: 2, parent: "น้ำตาล - ฟิล์ม" },
     { image: "images/any.jpg", cropOrigin: "50% 25%", zoom: 2.7, options: ["LUNAR (ลูน่า)", "CERI (เซรี่)", "NONG NOOONG (น้องนุ่ง)", "ANY (เอนี่)"], answer: 3, parent: "เอมี่ - บอนนี่" },
     { image: "images/avocean.jpg", cropOrigin: "20% 50%", zoom: 2.8, options: ["AVOCEAN (อะโวเชี่ยน)", "MR. SATURNWORLD", "METAA (เมต้า)", "LYKYOU (ไลก์ยู)"], answer: 0, parent: "จิมมี่ - ซี" },
-    { image: "images/yuzumumu.jpg", cropOrigin: "75% 65%", zoom: 3.0, options: ["POLCASAN (โพก้าซัง)", "YUZU MUMU (ยูซุ มูมู)", "JUMMO (จัมโม่)", "SAMRUAY (สำรวย)"], answer: 1, parent: "เฟิร์ส - ข้าวตัง" },
+   { image: "images/metaa.jpg", cropOrigin: "75% 65%", zoom: 3.0, options: ["POLCASAN (โพก้าซัง)", "METAA (เมต้า)", "JUMMO (จัมโม่)", "SAMRUAY (สำรวย)"], answer: 1, parent: "วิน - เมธวิน" },
     { image: "images/lookkhunnoo.jpg", cropOrigin: "40% 20%", zoom: 2.7, options: ["KING MAN (คิงแมน)", "NILKNHAKE (นิลค์เนค)", "LOOK KHUNNOO (ลูกคุณหนู)", "WESLEY (เวสลีย์)"], answer: 2, parent: "เจมีไนน์ - โฟร์ท" },
     { image: "images/domiia.jpg", cropOrigin: "60% 75%", zoom: 2.8, options: ["MOMO (โมโม่)", "BABII (เบบี๋)", "PAODY (เปาดี้)", "DOMIIA (โดเมียร์)"], answer: 3, parent: "เพิร์ธ - แซนต้า" },
     { image: "images/jummo.jpg", cropOrigin: "30% 70%", zoom: 2.9, options: ["JUMMO (จัมโม่)", "PERMPOON (เพิ่มพูน)", "TOMAFOX (โทมะฟอกซ์)", "GUINZLY (กวินซ์ลี่)"], answer: 0, parent: "จูเนียร์ - มาร์ค" },
