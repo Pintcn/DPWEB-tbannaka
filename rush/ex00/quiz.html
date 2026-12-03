@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ทำควิซ - คุณเป็นแฟนพันธุ์แท้แค่ไหน?</title>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="top-navbar">
+        <div class="nav-inner">
+            <a href="index.html" class="nav-logo">🧸 GMMTV Mascot Quiz</a>
+            <div class="nav-links">
+                <a href="index.html">หน้าแรก</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="page-wrapper">
+        
+        <!-- ส่วนเล่นเกม -->
+        <div id="quiz-box" class="card-box text-center">
+            <div class="quiz-top-bar">
+                <span id="question-counter" class="status-pill">ข้อที่ 1 / 20</span>
+                <span id="score-live" class="status-pill score">คะแนน: 0</span>
+            </div>
+
+            <div class="progress-track">
+                <div id="progress-bar" class="progress-fill"></div>
+            </div>
+
+            <div class="image-frame">
+                <img id="mascot-img" src="" alt="ทายมาสคอต">
+                <div id="zoom-hint" class="zoom-tag">🔍 ซูมดูดีๆ น้องคือใครเอ่ย?</div>
+            </div>
+
+            <h2 class="question-title">จากภาพนี้ คือมาสคอตตัวไหน?</h2>
+
+            <div id="options-container" class="options-grid"></div>
+
+            <div id="feedback-box" class="feedback-box hidden">
+                <p id="feedback-text"></p>
+                <button type="button" id="next-btn" class="btn-next" onclick="nextQuestion()">ข้อถัดไป ➡️</button>
+            </div>
+        </div>
+
+        <!-- ส่วนผลลัพธ์ของคุณ -->
+        <div id="result-box" class="card-box text-center hidden">
+            <span class="pill-badge">ผลลัพธ์ของคุณ</span>
+            <div id="result-emoji" class="hero-emoji">🏆</div>
+            <h2 id="rank-title" class="rank-heading">ระดับความแฟนพันธุ์แท้</h2>
+            
+            <div class="score-circle">
+                <span id="final-percent">0%</span>
+                <small id="final-score-text">ได้ 0 / 20 คะแนน</small>
+            </div>
+
+            <p id="rank-desc" class="subtitle"></p>
+
+            <div class="result-actions">
+                <button type="button" class="btn-main" onclick="restartQuiz()">ทำใหม่อีกครั้ง 🔄</button>
+                <a href="index.html" class="btn-outline">กลับหน้าแรก 🏠</a>
+            </div>
+        </div>
+
+        <!-- เรซูเม่ตัวเล็กๆ ด้านล่างสุด -->
+        <footer class="mini-resume">
+            <div class="resume-top">
+                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&q=80" alt="Profile" class="mini-avatar">
+                <div>
+                    <div class="resume-name">Alex Morgan <span class="resume-role">• Frontend & Web Developer</span></div>
+                    <p class="resume-bio">42 Bangkok Discovery Piscine • ผู้พัฒนาเว็บควิซนี้</p>
+                </div>
+            </div>
+            <div class="resume-details">
+                <div><strong>Skills:</strong> HTML5, CSS3, JavaScript, Responsive Design, C / Linux</div>
+                <div><strong>Contact:</strong> <a href="mailto:alex.morgan@example.com">alex.morgan@example.com</a> • <a href="https://github.com" target="_blank">GitHub</a></div>
+            </div>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
