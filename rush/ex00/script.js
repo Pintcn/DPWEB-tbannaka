@@ -20,6 +20,7 @@ const questions = [
     { image: "images/paody.jpg", cropOrigin: "35% 25%", zoom: 2.7, options: ["BABII (เบบี๋)", "ANY (เอนี่)", "PAODY (เปาดี้)", "LUNAR (ลูน่า)"], answer: 2, parent: "บุ๋น - เปรม" },
     { image: "images/guinzly.jpg", cropOrigin: "60% 35%", zoom: 2.8, options: ["WESLEY (เวสลีย์)", "CERI (เซรี่)", "LOOK KHUNNOO (ลูกคุณหนู)", "GUINZLY (กวินซ์ลี่)"], answer: 3, parent: "จอส - กวิน" }
 ];
+
 let currentQuestionIndex = 0;
 let score = 0;
 
