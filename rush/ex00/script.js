@@ -1,5 +1,5 @@
 // =========================================================================
-// 🛠️ ข้อมูลคำถามทั้ง 20 ข้อ (นำไฟล์รูปมาสคอตมาวางในโฟลเดอร์ แล้วเปลี่ยนตรง image: "...")
+// 🛠️ ข้อมูลมาสคอตทั้ง 20 ตัว (เปลี่ยนรูปภาพที่ช่อง image ได้เลย)
 // =========================================================================
 const questions = [
     { image: "https://placehold.co/400x400/74b9ff/ffffff?text=1.+POLCASAN", cropOrigin: "30% 25%", zoom: 2.8, options: ["POLCASAN (โพก้าซัง)", "BABII (เบบี๋)", "PERMPOON (เพิ่มพูน)", "JAIDEE (ใจดี)"], answer: 0, parent: "เต - นิว" },
@@ -27,24 +27,14 @@ const questions = [
 let currentQuestionIndex = 0;
 let score = 0;
 
-function switchScreen(screenId) {
-    document.getElementById("start-screen").classList.remove("active");
-    document.getElementById("quiz-screen").classList.remove("active");
-    document.getElementById("result-screen").classList.remove("active");
-    document.getElementById(screenId).classList.add("active");
-}
-
-function startGame() {
-    currentQuestionIndex = 0;
-    score = 0;
-    document.getElementById("score-live").textContent = "คะแนน: 0";
-    switchScreen("quiz-screen");
-    loadQuestion();
-}
+document.addEventListener("DOMContentLoaded", () => {
+    if (document.getElementById("quiz-box")) {
+        loadQuestion();
+    }
+});
 
 function loadQuestion() {
     const q = questions[currentQuestionIndex];
-    
     document.getElementById("question-counter").textContent = `ข้อที่ ${currentQuestionIndex + 1} / ${questions.length}`;
     document.getElementById("progress-bar").style.width = `${((currentQuestionIndex + 1) / questions.length) * 100}%`;
 
@@ -91,7 +81,7 @@ function checkAnswer(selectedIndex, selectedBtn) {
         feedbackText.style.color = "#d63031";
     }
 
-    document.getElementById("next-btn").textContent = (currentQuestionIndex === questions.length - 1) ? "ดูผลคะแนน 🏆" : "ข้อถัดไป ➡️";
+    document.getElementById("next-btn").textContent = (currentQuestionIndex === questions.length - 1) ? "ดูผลลัพธ์ของฉัน 🏆" : "ข้อถัดไป ➡️";
     document.getElementById("feedback-box").classList.remove("hidden");
 }
 
@@ -105,9 +95,10 @@ function nextQuestion() {
 }
 
 function showResult() {
-    switchScreen("result-screen");
+    document.getElementById("quiz-box").classList.add("hidden");
+    document.getElementById("result-box").classList.remove("hidden");
+
     const percentage = Math.round((score / questions.length) * 100);
-    
     document.getElementById("final-percent").textContent = `${percentage}%`;
     document.getElementById("final-score-text").textContent = `ได้ ${score} / ${questions.length} คะแนน`;
 
@@ -126,14 +117,19 @@ function showResult() {
     } else if (percentage >= 50) {
         resultEmoji.textContent = "🌟";
         rankTitle.textContent = `ชาวตึกเจ็มสายซัพพอร์ต (${percentage}%)`;
-        rankDesc.textContent = "ไม่ธรรมดาเลยนะ! รู้จักน้องๆ หลายตัวเลย แต่ยังมีบางตัวที่แอบซ่อนความน่ารักอยู่ ลองเล่นอีกรอบดูสิ!";
-    } else if (percentage >= 25) {
-        resultEmoji.textContent = "🧸";
-        rankTitle.textContent = `มือใหม่หัดเลี้ยงหลาน (${percentage}%)`;
-        rankDesc.textContent = "เพิ่งเริ่มเข้าด้อมมาสคอตใช่ไหมเอ่ย? น้องๆ กำลังรอให้คุณไปทำความรู้จักอยู่น้า ลองเล่นใหม่อีกรอบดูสิ!";
+        rankDesc.textContent = "ไม่ธรรมดาเลยนะ! รู้จักน้องๆ หลายตัวเลย ลองเล่นอีกรอบเพื่อเก็บให้ครบนะ!";
     } else {
         resultEmoji.textContent = "🐣";
-        rankTitle.textContent = `ผู้มาเยือนตึกเจ็มหน้าใหม่ (${percentage}%)`;
-        rankDesc.textContent = "อาจจะยังจำหน้าหลานๆ ไม่ค่อยได้ ไม่เป็นไรนะ! กดเล่นใหม่เพื่อจำหน้าน้องๆ อีกรอบได้เลย";
+        rankTitle.textContent = `มือใหม่หัดเลี้ยงหลาน (${percentage}%)`;
+        rankDesc.textContent = "ไม่เป็นไรนะ! กดทำใหม่อีกครั้งเพื่อจำหน้าน้องๆ อีกรอบได้เลย";
     }
+}
+
+function restartQuiz() {
+    currentQuestionIndex = 0;
+    score = 0;
+    document.getElementById("score-live").textContent = "คะแนน: 0";
+    document.getElementById("result-box").classList.add("hidden");
+    document.getElementById("quiz-box").classList.remove("hidden");
+    loadQuestion();
 }
