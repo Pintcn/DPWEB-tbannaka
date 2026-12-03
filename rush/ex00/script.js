@@ -1,5 +1,4 @@
 const questions = [
-   const questions = [
     { image: "images/polcasan.jpg", cropOrigin: "30% 25%", zoom: 2.8, options: ["POLCASAN (โพก้าซัง)", "BABII (เบบี๋)", "PERMPOON (เพิ่มพูน)", "JAIDEE (ใจดี)"], answer: 0, parent: "เต - นิว" },
     { image: "images/permpoon.jpg", cropOrigin: "70% 30%", zoom: 2.8, options: ["TOMAFOX (โทมะฟอกซ์)", "PERMPOON (เพิ่มพูน)", "AVOCEAN (อะโวเชี่ยน)", "JUMMO (จัมโม่)"], answer: 1, parent: "ปอนด์ - ภูวินทร์" },
     { image: "images/babii.jpg", cropOrigin: "50% 75%", zoom: 2.6, options: ["KING MAN (คิงแมน)", "SAMRUAY (สำรวย)", "BABII (เบบี๋)", "DOMIIA (โดเมียร์)"], answer: 2, parent: "ออฟ - กัน" },
